@@ -1,0 +1,5 @@
+name: recovery
+dependencies:
+  - bioconda::pyranges
+  - pandas
+  - python

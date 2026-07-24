@@ -1,0 +1,5 @@
+name: map_hifi
+dependencies:
+  - bioconda::samtools>=1.22
+  - bioconda::pbmm2>=1.17
+  - bioconda::mosdepth>=0.3.10

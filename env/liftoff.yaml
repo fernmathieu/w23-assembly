@@ -1,0 +1,3 @@
+name: liftoff
+dependencies:
+  - bioconda::liftoff=1.6.3

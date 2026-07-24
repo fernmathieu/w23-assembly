@@ -1,0 +1,3 @@
+name: sra
+dependencies:
+  - bioconda::sra-tools=3.2.1

@@ -1,0 +1,4 @@
+name: gffutil
+dependencies:
+  - bioconda::gffread=0.12.9
+  - bioconda::gffcompare=0.12.10

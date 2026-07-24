@@ -1,0 +1,3 @@
+name: createCoverageTable
+dependencies:
+  - bioconda::bioawk>=1.0

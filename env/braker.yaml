@@ -1,0 +1,4 @@
+name: braker
+dependencies:
+  - bioconda::braker3=3.0.8
+  - conda-forge::openjdk=8

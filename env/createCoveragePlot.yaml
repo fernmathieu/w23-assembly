@@ -1,0 +1,3 @@
+name : create_coverage_plot
+dependencies:
+  - conda-forge::r-ggplot2>=4.0

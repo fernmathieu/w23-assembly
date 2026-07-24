@@ -1,0 +1,6 @@
+name: ruby
+dependencies:
+  - conda-forge::ruby=4.0.6
+  - conda-forge::imagemagick
+  - pip:
+      - gems

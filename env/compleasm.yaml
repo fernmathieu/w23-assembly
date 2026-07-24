@@ -1,0 +1,4 @@
+name: compleasm
+dependencies:
+  - bioconda::compleasm=0.2.8
+  - main::python>=2.7

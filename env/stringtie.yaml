@@ -1,0 +1,3 @@
+name: stringtie
+dependencies:
+  - bioconda::stringtie=3.0.3

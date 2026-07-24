@@ -1,0 +1,3 @@
+name: fcs-gx
+dependencies:
+  - bioconda::ncbi-fcs-gx=0.5.5

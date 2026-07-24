@@ -1,0 +1,3 @@
+name: assemblyStats
+dependencies:
+  - bioconda::assembly-stats>=1.0

@@ -1,0 +1,5 @@
+name: buscoRscript
+dependencies:
+  - conda-forge::r-ggplot2>=4.0
+  - conda-forge::r-tidyverse>=2.0
+  - conda-forge::r-reshape2>=1.4

@@ -1,0 +1,3 @@
+name: dagchainer
+dependencies:
+  - bioconda::dagchainer=r120920

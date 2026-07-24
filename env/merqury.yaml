@@ -1,0 +1,4 @@
+name: merqury
+dependencies:
+  - bioconda::merqury>=1.3
+  - bioconda::meryl>=1.3
